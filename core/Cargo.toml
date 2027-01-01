@@ -1,0 +1,20 @@
+[package]
+name = "gym-core"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+name = "gym_core"
+
+[[bin]]
+name = "gym-server"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde", "std"] }
+getrandom = "0.3"
+serde = { version = "1", features = ["derive"] }
+# Both devices compare their data by its text, so numbers must survive exactly.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"

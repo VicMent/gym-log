@@ -1,0 +1,41 @@
+{
+  "clawd": {
+    "width": 80,
+    "height": 64,
+    "frames": 12,
+    "frame_ms": 140,
+    "rows": [
+      "press",
+      "squat",
+      "deadlift",
+      "curl",
+      "raise",
+      "rest",
+      "record",
+      "bench",
+      "pullup",
+      "pushup",
+      "treadmill"
+    ]
+  },
+  "icons": {
+    "width": 24,
+    "height": 24,
+    "frames": 8,
+    "frame_ms": 140,
+    "rows": [
+      "weight",
+      "bell",
+      "timer",
+      "water",
+      "heart",
+      "streak",
+      "bolt",
+      "log",
+      "calendar",
+      "progress",
+      "done",
+      "trophy"
+    ]
+  }
+}
