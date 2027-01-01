@@ -2,7 +2,7 @@
 
 A training and food log for Windows and Android, with its own sync server. Written in Rust.
 
-![Progress, with example numbers](docs/progress.png)
+![The food tab, with example numbers](docs/food.png)
 
 Type or paste a note the way you would write it anyway, such as `Bench 80 x 7`. The app turns it into sets, counts them per muscle and plans your next session.
 
@@ -14,7 +14,7 @@ Type or paste a note the way you would write it anyway, such as `Bench 80 x 7`. 
 - **Shows progress**: strength, weight, steps and training days.
 - **Works offline.** Every device keeps all data itself, and syncs when the server is in reach.
 
-<img src="docs/food.png" alt="The food tab, with example numbers" width="600">
+![The progress tab, with example numbers](docs/progress.png)
 
 ## How it is built
 
